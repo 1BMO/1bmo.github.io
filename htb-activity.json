@@ -1,12 +1,39 @@
 [
   {
-    "url": "https://app.hackthebox.com/machines/DoubleTake",
-    "title": "Got user on DoubleTake",
+    "url": "https://app.hackthebox.com/machines/Orion",
+    "title": "Rooted Orion",
     "date": "2026-11-29",
-    "note": "Machine · user flag",
+    "note": "Machine · root",
+    "id": "machine:orion",
+    "tag": "HTB Labs",
+    "img": "htb-img/m945.png"
+  },
+  {
+    "url": "https://app.hackthebox.com/machines/Nexus",
+    "title": "Rooted Nexus",
+    "date": "2026-11-29",
+    "note": "Machine · root",
+    "id": "machine:nexus",
+    "tag": "HTB Labs",
+    "img": "htb-img/m948.png"
+  },
+  {
+    "url": "https://app.hackthebox.com/machines/DoubleTake",
+    "title": "Rooted DoubleTake",
+    "date": "2026-11-29",
+    "note": "Machine · root",
     "id": "machine:doubletake",
     "tag": "HTB Labs",
     "img": "htb-img/m1018.png"
+  },
+  {
+    "url": "https://app.hackthebox.com/machines/Baby",
+    "title": "Rooted Baby",
+    "date": "2026-11-29",
+    "note": "Machine · root",
+    "id": "machine:baby",
+    "tag": "HTB Labs",
+    "img": "htb-img/m739.png"
   },
   {
     "title": "Solved Space Explorer",
@@ -304,15 +331,6 @@
     "id": "machine:nimbus",
     "tag": "HTB Labs",
     "img": "htb-img/m912.png"
-  },
-  {
-    "url": "https://app.hackthebox.com/machines/Nexus",
-    "title": "Got user on Nexus",
-    "date": "2026-06-23",
-    "note": "Machine · user flag",
-    "id": "machine:nexus",
-    "tag": "HTB Labs",
-    "img": "htb-img/m948.png"
   },
   {
     "url": "https://app.hackthebox.com/machines/TwoMillion",

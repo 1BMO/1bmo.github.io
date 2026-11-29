@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://app.hackthebox.com/machines/DoubleTake",
+    "title": "Got user on DoubleTake",
+    "date": "2026-11-29",
+    "note": "Machine · user flag",
+    "id": "machine:doubletake",
+    "tag": "HTB Labs",
+    "img": "htb-img/m1018.png"
+  },
+  {
     "title": "Solved Space Explorer",
     "date": "2026-11-17",
     "note": "Challenge",

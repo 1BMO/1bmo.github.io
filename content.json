@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "1bm0. Penetration tester.",
-    "text": "I’m an error-based human who likes breaking AI, web apps and Active Directory environments, then writing up how it happened so it can be fixed. CPTS certified, built entirely through hands-on lab work.",
+    "text": "Junior penetration tester, CPTS certified. HTB Pro Hacker with 68 machines compromised across web apps, Active Directory and lately AI. Open to remote junior pentest, vulnerability assessment and security analyst roles, available now.",
     "btn1": "Read writeups",
     "btn2": "See certifications"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "about": [
-    "Some people call me a sentient glitch. I prefer error-based human: hand me something broken and I get weirdly happy. Not because I like chaos, but because every error message is a free hint about how the thing really works.",
-    "That curiosity became about two years of lab work, a Pro Hacker rank on HTB, and an HTB CPTS. Mostly web apps and Active Directory, and lately AI, which fails in surprisingly familiar ways. The part I care about most comes after the break: writing it up clearly enough that someone can actually fix it. I report with SysReptor and let Python handle the boring parts.",
-    "Next goal is bug bounty hunting. Until then I’m open to junior pentesting, vulnerability assessment, and security analyst roles."
+    "Every error message is a free hint about how something really works, and I've never been good at leaving one unread.",
+    "That curiosity became about two years of lab work on Hack The Box: a Pro Hacker rank, 68 machines compromised, and the CPTS, earned through a 10-day practical exam with a full commercial-grade report. Mostly web apps and Active Directory, and lately AI, which fails in surprisingly familiar ways. The part I care about most comes after the break: writing it up clearly enough that someone can actually fix it. I report with SysReptor and let Python handle the boring parts.",
+    "I'm open to junior penetration testing, vulnerability assessment and security analyst roles, remote, and I'm also active in bug bounty."
   ],
   "skills": [
     {
@@ -171,6 +171,32 @@
       "date": "2026-10-22",
       "note": "A really HARD and LONG module the test your programming skills and your MATH , or your ability to use AI ;)",
       "url": "https://academy.hackthebox.com/achievement/1975371/302"
+    }
+  ],
+  "xp": [
+    {
+      "name": "Web exploitation",
+      "xp": 742
+    },
+    {
+      "name": "Active Directory",
+      "xp": 668
+    },
+    {
+      "name": "Privilege escalation",
+      "xp": 615
+    },
+    {
+      "name": "Pivoting & tunneling",
+      "xp": 453
+    },
+    {
+      "name": "Offensive AI",
+      "xp": 327
+    },
+    {
+      "name": "Bug bounty",
+      "xp": 118
     }
   ],
   "progressCats": [

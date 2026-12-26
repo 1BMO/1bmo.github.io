@@ -1,5 +1,14 @@
 [
   {
+    "title": "Solved AI SPACE",
+    "date": "2026-12-26",
+    "note": "Challenge",
+    "url": "https://app.hackthebox.com/challenges/AI%20SPACE",
+    "id": "challenge:738",
+    "tag": "HTB Labs",
+    "img": "htb-img/c738.svg"
+  },
+  {
     "url": "https://app.hackthebox.com/machines/Orion",
     "title": "Rooted Orion",
     "date": "2026-11-29",

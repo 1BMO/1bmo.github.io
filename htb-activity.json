@@ -1,5 +1,32 @@
 [
   {
+    "title": "Solved Prometheon",
+    "date": "2026-12-28",
+    "note": "Challenge",
+    "url": "https://app.hackthebox.com/challenges/Prometheon",
+    "id": "challenge:753",
+    "tag": "HTB Labs",
+    "img": "htb-img/c753.svg"
+  },
+  {
+    "title": "Solved Lost in Hyperspace",
+    "date": "2026-12-28",
+    "note": "Challenge",
+    "url": "https://app.hackthebox.com/challenges/Lost%20in%20Hyperspace",
+    "id": "challenge:739",
+    "tag": "HTB Labs",
+    "img": "htb-img/c739.svg"
+  },
+  {
+    "title": "Solved Fuel Crisis",
+    "date": "2026-12-28",
+    "note": "Challenge",
+    "url": "https://app.hackthebox.com/challenges/Fuel%20Crisis",
+    "id": "challenge:741",
+    "tag": "HTB Labs",
+    "img": "htb-img/c741.svg"
+  },
+  {
     "title": "Solved AI SPACE",
     "date": "2026-12-26",
     "note": "Challenge",
